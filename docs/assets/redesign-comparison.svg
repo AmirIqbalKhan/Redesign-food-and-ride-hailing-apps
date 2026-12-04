@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="370" viewBox="0 0 1120 370" role="img" aria-labelledby="title description">
+  <title id="title">Two design decisions in an on-demand app</title>
+  <desc id="description">A food basket totals two meals and one extra roll at Rs 5,230. A rider compares a Rs 760 offer arriving in two minutes with a Rs 710 offer arriving in four minutes.</desc>
+  <defs>
+    <pattern id="roads" width="35" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-19)">
+      <rect width="35" height="30" fill="#e3ebe9"/>
+      <path d="M0 0H35M0 0V30" fill="none" stroke="#f8fbfa" stroke-width="5"/>
+    </pattern>
+    <clipPath id="map"><rect x="859" y="39" width="195" height="62" rx="10"/></clipPath>
+  </defs>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <rect width="1120" height="370" rx="18" fill="#f4f2ed"/>
+    <rect x="14" y="14" width="538" height="342" rx="12" fill="#fffaf2" stroke="#dfd6c8"/>
+    <rect x="568" y="14" width="538" height="342" rx="12" fill="#f5f9f8" stroke="#cfdbd9"/>
+    <g fill="#3b3026">
+      <text x="44" y="54" font-size="13" font-weight="700" letter-spacing="1.8" fill="#8b4b2a">FOOD ORDERING</text>
+      <text x="43" y="96" font-size="31" font-weight="650">Your basket</text>
+      <rect x="43" y="118" width="480" height="141" rx="11" fill="#fff" stroke="#dfd6c8"/>
+      <path d="M62 189H505" fill="none" stroke="#e8e2d8"/>
+      <text x="66" y="151" font-size="20" font-weight="650">Family meal</text>
+      <text x="66" y="175" font-size="15" fill="#685e52">2 meals × Rs 2,590</text>
+      <text x="497" y="159" text-anchor="end" font-size="20" font-weight="600">Rs 5,180</text>
+      <text x="66" y="219" font-size="20" font-weight="650">Extra dinner roll</text>
+      <text x="66" y="243" font-size="15" fill="#685e52">1 extra × Rs 50</text>
+      <text x="497" y="226" text-anchor="end" font-size="20" font-weight="600">Rs 50</text>
+      <rect x="43" y="277" width="480" height="56" rx="10" fill="#65371f"/>
+      <text x="65" y="312" fill="#fffaf3" font-size="19" font-weight="600">Review order</text>
+      <text x="497" y="313" fill="#fffaf3" text-anchor="end" font-size="25" font-weight="700">Rs 5,230</text>
+    </g>
+    <g fill="#153e40">
+      <text x="598" y="54" font-size="13" font-weight="700" letter-spacing="1.8" fill="#246568">RIDE-HAILING</text>
+      <text x="597" y="96" font-size="30" font-weight="650">Choose a driver</text>
+      <g clip-path="url(#map)">
+        <rect x="859" y="39" width="195" height="62" fill="url(#roads)"/>
+        <path d="M875 84h53l21-18h48l15-14h24" fill="none" stroke="#276d70" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="875" cy="84" r="5.7" fill="white" stroke="#225f62" stroke-width="3"/>
+        <rect x="1031" y="47" width="10" height="10" rx="1" fill="#19484b"/>
+      </g>
+      <rect x="597" y="118" width="480" height="64" rx="10" fill="#fff" stroke="#b7c9c7"/>
+      <circle cx="622" cy="150" r="8" fill="none" stroke="#768d8a" stroke-width="2"/>
+      <text x="644" y="145" font-size="19" font-weight="650">Driver A</text>
+      <text x="644" y="167" font-size="15" fill="#405d5d">Pickup in 2 min</text>
+      <text x="1052" y="157" text-anchor="end" font-size="21" font-weight="600">Rs 760</text>
+      <rect x="597" y="194" width="480" height="64" rx="10" fill="#e5f1ec" stroke="#267266" stroke-width="2"/>
+      <circle cx="622" cy="226" r="8" fill="white" stroke="#24675d" stroke-width="2"/>
+      <circle cx="622" cy="226" r="4" fill="#24675d"/>
+      <text x="644" y="221" font-size="19" font-weight="650">Driver B</text>
+      <text x="644" y="243" font-size="15" fill="#405d5d">Pickup in 4 min</text>
+      <text x="1052" y="233" text-anchor="end" font-size="21" font-weight="650">Rs 710</text>
+      <rect x="597" y="277" width="480" height="56" rx="10" fill="#164e50"/>
+      <text x="837" y="312" text-anchor="middle" fill="#fff" font-size="19" font-weight="650">Accept Driver B’s offer · Rs 710</text>
+    </g>
+  </g>
+</svg>
